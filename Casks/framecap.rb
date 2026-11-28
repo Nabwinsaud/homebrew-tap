@@ -18,8 +18,8 @@ cask "framecap" do
   end
 
   zap trash: [
+    "~/Library/Preferences/io.github.nabwinsaud.clip.plist",
     "~/Library/Preferences/io.github.nabwinsaud.framecap.plist",
     "~/Library/Saved Application State/io.github.nabwinsaud.framecap.savedState",
-    "~/Library/Preferences/io.github.nabwinsaud.clip.plist",
   ]
 end
