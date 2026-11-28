@@ -12,10 +12,8 @@ cask "framecap" do
   app "Framecap.app"
 
   # Framecap isn't notarized yet; clear the download quarantine so it opens normally.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Framecap.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "Framecap.app"], base: :appdir
   end
 
   zap trash: [
