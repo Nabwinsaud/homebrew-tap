@@ -7,7 +7,7 @@ cask "framecap" do
   desc "Native screen recorder with camera bubble, area capture and clean audio"
   homepage "https://github.com/Nabwinsaud/framecap"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Framecap.app"
 
