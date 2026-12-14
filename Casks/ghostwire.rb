@@ -7,7 +7,7 @@ cask "ghostwire" do
   desc "Local HTTPS intercepting proxy for web security testing"
   homepage "https://github.com/Nabwinsaud/ghostwire"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Ghostwire.app"
 
