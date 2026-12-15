@@ -1,6 +1,6 @@
 cask "ghostwire" do
-  version "0.1.2"
-  sha256 "c95ef675a8bbdd26adbf9a38d3641d14e435f5a265e83cbeb16188e5f61c3733"
+  version "0.1.3"
+  sha256 "51dab73ece40b35614651a3a8f0e3c3e74e89313b34df09b0079ab050e6374c9"
 
   url "https://github.com/Nabwinsaud/ghostwire/releases/download/v#{version}/Ghostwire-#{version}.zip"
   name "Ghostwire"
