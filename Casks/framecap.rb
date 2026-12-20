@@ -1,6 +1,6 @@
 cask "framecap" do
-  version "0.2.2"
-  sha256 "f2a89162d79153dddb391cfd236f0b1f03784e0c7c13a76c2da371a872884ea3"
+  version "0.2.3"
+  sha256 "4b502769d2d507689b7a7fab812e97d81d147fc7f184f29deb0ae9e5bf4a608e"
 
   url "https://github.com/Nabwinsaud/framecap/releases/download/v#{version}/Framecap-#{version}.zip"
   name "Framecap"
