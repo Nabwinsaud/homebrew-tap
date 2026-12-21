@@ -8,3 +8,4 @@ brew tap Nabwinsaud/tap
 |---|---|---|
 | [Mantra](https://github.com/Nabwinsaud/mantra) | `brew install Nabwinsaud/tap/mantra` | Keyboard-first PostgreSQL terminal IDE |
 | [Framecap](https://github.com/Nabwinsaud/framecap) | `brew install --cask Nabwinsaud/tap/framecap` | Native macOS screen recorder |
+| [Tick](https://github.com/Nabwinsaud/tick) | `brew install --cask Nabwinsaud/tap/tick` | Tiny floating clock |
