@@ -1,8 +1,8 @@
 class Mantra < Formula
   desc "Keyboard-first PostgreSQL terminal IDE"
   homepage "https://github.com/Nabwinsaud/mantra"
-  url "https://github.com/Nabwinsaud/mantra/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "ce9a7d7fed9725d57ec6f276f21d5a3966838da5159bbdf104300cf4499cb6bf"
+  url "https://github.com/Nabwinsaud/mantra/archive/refs/tags/v0.4.2.tar.gz"
+  sha256 "4965a46c2cfd06b37f236787d06b5aa9d6cf61648898d91bc3c64596a33113c0"
   license "MIT"
   head "https://github.com/Nabwinsaud/mantra.git", branch: "main"
 
