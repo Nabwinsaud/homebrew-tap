@@ -1,6 +1,6 @@
 cask "tick" do
-  version "1.0.1"
-  sha256 "d1f561afd1eccee8a071b66fa61f9bf220d6e08fe986362890fe1f0b17d0d244"
+  version "1.1.0"
+  sha256 "4c7af1f0a5f001002a3604dfb2e5fa0963179a9aa508eeabca803cd653160270"
 
   url "https://github.com/Nabwinsaud/tick/releases/download/v#{version}/Tick.zip"
   name "Tick"
