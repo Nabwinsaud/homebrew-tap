@@ -1,24 +1,24 @@
 class Mantra < Formula
   desc "Keyboard-first PostgreSQL terminal IDE"
   homepage "https://github.com/Nabwinsaud/mantra"
-  version "0.4.3"
+  version "0.4.4"
   license "MIT"
 
   # macOS installs the ready-built program, so nobody has to download Rust and LLVM.
   on_macos do
     on_arm do
-      url "https://github.com/Nabwinsaud/mantra/releases/download/v0.4.3/mantra-0.4.3-aarch64-apple-darwin.tar.gz"
-      sha256 "e50afa821ecc0879b31d5193cb2d13d9aa8b9a3000fb3508f349e50f0ed846a3"
+      url "https://github.com/Nabwinsaud/mantra/releases/download/v0.4.4/mantra-0.4.4-aarch64-apple-darwin.tar.gz"
+      sha256 "c0cd7dea1987b2afb0f018111a3357d1cac05b26c2a7692dcdb14a5ddb4f8c70"
     end
     on_intel do
-      url "https://github.com/Nabwinsaud/mantra/releases/download/v0.4.3/mantra-0.4.3-x86_64-apple-darwin.tar.gz"
-      sha256 "ab2bb12f893b0f09a73f878443da8d4b47aab0277698ff67da7ba40e0386566f"
+      url "https://github.com/Nabwinsaud/mantra/releases/download/v0.4.4/mantra-0.4.4-x86_64-apple-darwin.tar.gz"
+      sha256 "6b1fe6e8101d202e800f7f848363311094b2b4bba46a72eae945f858e33cf912"
     end
   end
 
   on_linux do
-    url "https://github.com/Nabwinsaud/mantra/archive/refs/tags/v0.4.3.tar.gz"
-    sha256 "b5ae9d746d3ff557569972a58141ef2b6b222114083840acff28187d6b19c496"
+    url "https://github.com/Nabwinsaud/mantra/archive/refs/tags/v0.4.4.tar.gz"
+    sha256 "c2bb60cf58b70f889f6eb1f57f9196fbef6f3f5432752e71521dd54e0ef435a4"
     depends_on "rust" => :build
   end
 
