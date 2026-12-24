@@ -1,6 +1,6 @@
 cask "timespent" do
-  version "1.0.0"
-  sha256 "3da08765ac3f58ad14982dec77bcd66e97324210d99bd73360b17a9ced718f0b"
+  version "1.0.1"
+  sha256 "6928df4fc033ba0f71bfc6214110ab95f9bfd441f23e2120e16ea243a7bd1aa3"
 
   url "https://github.com/Nabwinsaud/timespent/releases/download/v#{version}/Timespent.zip"
   name "Timespent"
