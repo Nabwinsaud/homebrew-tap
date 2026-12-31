@@ -1,6 +1,6 @@
 cask "hop-connect" do
-  version "0.1.0"
-  sha256 "17b90829d32f0b2480054050476aa43691fc75f454057bc362227fe9e61570e4"
+  version "0.1.1"
+  sha256 "728b3dc01531bebccf9007d88ece02c9123b6463ad35103ef861cfd401e20a02"
 
   url "https://github.com/Nabwinsaud/hop/releases/download/v#{version}/Hop.zip"
   name "Hop"
@@ -18,10 +18,10 @@ cask "hop-connect" do
                         writable_paths: ["Hop.app"], writable_base: :appdir
   end
 
-  uninstall quit: "io.github.nabwinsaud.hop"
+  uninstall quit: "io.github.nabwinsaud.hop-connect"
 
   zap trash: [
     "~/Library/Application Support/hop",
-    "~/Library/Preferences/io.github.nabwinsaud.hop.plist",
+    "~/Library/Preferences/io.github.nabwinsaud.hop-connect.plist",
   ]
 end
