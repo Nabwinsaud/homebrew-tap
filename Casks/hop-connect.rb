@@ -1,6 +1,6 @@
 cask "hop-connect" do
-  version "0.3.0"
-  sha256 "64444389acab742ad6e9a3685649a34381e26c3ae11833f554f9e60a71bb612f"
+  version "0.4.0"
+  sha256 "6921019480fd424e6f09625588f38317d1b11b6b06f1290f280118eb66825b6d"
 
   url "https://github.com/Nabwinsaud/hop/releases/download/v#{version}/Hop.zip"
   name "Hop"
